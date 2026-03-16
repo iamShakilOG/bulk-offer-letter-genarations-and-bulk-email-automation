@@ -7,5 +7,7 @@ __pycache__/
 *.log
 *.docx
 *.csv
+!recipients.example.csv
+!template.example.docx
 .DS_Store
 Thumbs.db
