@@ -1,0 +1,25 @@
+{
+  "template_docx": "Template for Contractual Appointment letter- (Name) Trainee Annotator.docx",
+  "csv_path": "recipients.csv",
+  "output_dir": "out",
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "username": "mohammad.shakil@quantigo.ai",
+    "from_name": "Quantigo AI HR",
+    "use_tls": true
+  },
+  "csv_columns": {
+    "to_email": "Email",
+    "Issue Date": "Issue Date",
+    "Name": "Name",
+    "Address": "Address",
+    "Designation": "Designation",
+    "Start Date/ Joining Date": "Start Date/ Joining Date",
+    "End Date": "End Date",
+    "Salary": "Salary",
+    "Bonus": "Bonus"
+  },
+  "pdf_engine": "libreoffice",
+  "libreoffice_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe"
+}

@@ -1,0 +1,6 @@
+Dear {{ Name }},
+
+Please find attached your contractual appointment letter.
+
+Best regards,
+HR Team
