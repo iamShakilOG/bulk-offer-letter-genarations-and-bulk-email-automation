@@ -1,13 +1,13 @@
 .env
 .env.*
 logs/
-out/
+output/
 __pycache__/
 *.pyc
 *.log
 *.docx
 *.csv
-!recipients.example.csv
-!template.example.docx
+!data/recipients.example.csv
+!templates/template.example.docx
 .DS_Store
 Thumbs.db

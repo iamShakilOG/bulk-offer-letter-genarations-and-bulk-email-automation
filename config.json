@@ -1,7 +1,7 @@
 {
-  "template_docx": "Template for Contractual Appointment letter- (Name) Trainee Annotator.docx",
-  "csv_path": "recipients.csv",
-  "output_dir": "out",
+  "template_docx": "templates/Template for Contractual Appointment letter- (Name) Trainee Annotator.docx",
+  "csv_path": "data/recipients.csv",
+  "output_dir": "output",
   "smtp": {
     "host": "smtp.gmail.com",
     "port": 587,

@@ -10,14 +10,21 @@ This tool generates individualized appointment letters from a DOCX template and 
 4. Choose `y` to save the values for next time (optional).
 5. Check the `logs` folder after completion.
 
+## Folder Structure
+- `src/`: Main automation script
+- `templates/`: DOCX and email templates
+- `data/`: Recipient CSV files
+- `output/`: Generated DOCX/PDF files
+- `logs/`: Run logs and reports
+
 ## Configuration Files
 - `config.json`: SMTP settings and file paths
-- `email_subject.txt`: Email subject template
-- `email_body.txt`: Email body template
-- `recipients.csv`: Recipient data (confidential)
+- `templates/email_subject.txt`: Email subject template
+- `templates/email_body.txt`: Email body template
+- `data/recipients.csv`: Recipient data (confidential)
 - `requirements.txt`: Python dependencies
 - `config.example.json`: Safe example config
-- `recipients.example.csv`: Safe example CSV
+- `data/recipients.example.csv`: Safe example CSV
 
 ## Requirements
 - Python 3.9+

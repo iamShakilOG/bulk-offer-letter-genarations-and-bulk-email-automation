@@ -1,7 +1,7 @@
 {
-  "template_docx": "template.example.docx",
-  "csv_path": "recipients.example.csv",
-  "output_dir": "out",
+  "template_docx": "templates/template.example.docx",
+  "csv_path": "data/recipients.example.csv",
+  "output_dir": "output",
   "smtp": {
     "host": "smtp.gmail.com",
     "port": 587,

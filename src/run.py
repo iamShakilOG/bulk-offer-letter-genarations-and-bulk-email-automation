@@ -260,8 +260,8 @@ def main():
     validate_config(cfg, logger)
     validate_placeholders(cfg, logger)
 
-    subject_tpl = load_text("email_subject.txt")
-    body_tpl = load_text("email_body.txt")
+    subject_tpl = load_text("templates/email_subject.txt")
+    body_tpl = load_text("templates/email_body.txt")
 
     with open(cfg["csv_path"], encoding="utf-8") as f:
         rows = list(csv.DictReader(f))

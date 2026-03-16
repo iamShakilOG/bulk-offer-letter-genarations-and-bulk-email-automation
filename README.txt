@@ -10,11 +10,18 @@ Quick Start (Windows)
 4) Choose y to save the values for next time (optional)
 5) Check the logs folder after completion
 
+Folder Structure
+- src/: Main automation script
+- templates/: DOCX and email templates
+- data/: Recipient CSV files
+- output/: Generated DOCX/PDF files
+- logs/: Run logs and reports
+
 Configuration Files
 - config.json: SMTP settings and file paths
-- email_subject.txt: Email subject template
-- email_body.txt: Email body template
-- recipients.csv: Recipient data
+- templates/email_subject.txt: Email subject template
+- templates/email_body.txt: Email body template
+- data/recipients.csv: Recipient data
 - requirements.txt: Python dependencies
 
 Requirements
